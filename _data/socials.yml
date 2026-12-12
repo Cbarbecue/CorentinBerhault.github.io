@@ -9,7 +9,7 @@ linkedin_username: https://www.linkedin.com/in/corentin-berhault-7b732b380/
 rss_icon: false # comment this line to hide the RSS icon
 # scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
-whatsapp_number: +33 6 47 35 42 26 # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
+# whatsapp_number: +33 6 47 35 42 26 # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 github_username: Cbarbecue
 #custom_social: # can be any name here other than the ones already defined in the jekyll-socials plugin
  # logo: https://www.alberteinstein.com/wp-content/uploads/2024/03/cropped-favicon-192x192.png # can be png, svg, jpg
