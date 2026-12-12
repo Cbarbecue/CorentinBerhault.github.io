@@ -5,6 +5,7 @@ description: Saturated absorption spectroscopy and FPGA-based PID frequency stab
 importance: 3
 category: lab reports
 permalink: /projects/cs-frequency-locking/
+img: assets/img/laserlock.jpg
 ---
 
 **Type:** DigiQ EFFEQT Advanced Laboratory Practical · **Location:** Universitat de Barcelona (October 2026)  
