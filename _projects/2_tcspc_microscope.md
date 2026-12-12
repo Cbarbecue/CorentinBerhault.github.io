@@ -5,6 +5,7 @@ description: Building and characterizing a picosecond single-photon counting mic
 importance: 2
 category: lab reports
 permalink: /projects/tcspc-microscope/
+img: assets/img/tcspc_setup.jpg
 ---
 
 **Type:** QTEP M2 Advanced Laboratory Practice · **Location:** IPCMS, Université de Strasbourg (November 2026)  
