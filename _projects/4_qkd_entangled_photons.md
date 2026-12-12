@@ -5,6 +5,7 @@ description: Macroscopic BB84 protocol implementation, eavesdropper QBER detecti
 importance: 4
 category: lab reports
 permalink: /projects/qkd-entangled-photons/
+img: assets/img/QKD.jpg
 ---
 
 **Type:** Guided Research Project · **Location:** IPCMS, Université de Strasbourg (April 2026)  
