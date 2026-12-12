@@ -5,7 +5,7 @@ description: Scientific poster & ongoing optical-trapping experiment testing mut
 importance: 1
 category: research
 permalink: /projects/mutual-linearity/
-img: assets/img/projects/MLSimu.jpg
+img: assets/img/MLSimu.jpg
 ---
 
 **Type:** Scientific Poster & Ongoing Research · **Group:** [LIMACS (CESQ–ISIS, Université de Strasbourg)](https://nano.isis.unistra.fr/) & CINaM (Aix-Marseille Université / CNRS)  
