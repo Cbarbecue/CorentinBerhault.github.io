@@ -61,7 +61,7 @@ Fourteen-week R&D internship bridging live-cell thermal hardware engineering and
 
 ### Posters and Presentations
 
-* **Simulation of mutual linearity in nonequilibrium Brownian dynamics** *(Scientific Poster, 2026)*  
+* **Simulation of mutual linearity in nonequilibrium Brownian dynamics** *(Scientific Poster, 2026)* — [Project page](/projects/mutual-linearity/) · [Poster PDF](/assets/pdf/mutual_linearity_poster.pdf) 
   Albert Mridul Grass, **Corentin Berhault**, Dima Borishkovsky, Pedro Harunari, Eloïse Devaux, Cyriaque Genet, Salambô Dago — *ISIS (UMR 7006, Université de Strasbourg) & CINaM (Aix-Marseille Université / CNRS)*.  
   *Simulated overdamped Langevin dynamics of an optically trapped silica nanoparticle under Red Pitaya threshold-triggered feedback kicks, verifying mutual linearity of stationary states and Laplace-transformed relaxation currents across perturbation strengths.*
 
@@ -111,6 +111,7 @@ Fourteen-week R&D internship bridging live-cell thermal hardware engineering and
 ### Selected Laboratory and Technical Projects
 
 #### Time-Correlated Single-Photon Counting (TCSPC) Epifluorescence Microscope
+[Project page](/projects/tcspc-microscope/) · [Report PDF](/assets/pdf/tcspc_fluorescence_report.pdf)
 **IPCMS · QTEP M2 Advanced Laboratory Practice** · *November 2026*  
 *With Eve Gilquin · Supervised by Jérémie Léonard and Ana Tender*
 
@@ -120,6 +121,7 @@ Fourteen-week R&D internship bridging live-cell thermal hardware engineering and
 * Performed three-angle polarized TCSPC (90°, magic angle 54.7°, 0°) with G-factor calibration to contrast rotational diffusion in water (**θ = 0.258 ns**) versus glycerol (**θ = 12.03 ns**), and verified dynamic collisional quenching by potassium iodide via the Stern–Volmer relation (**k<sub>q</sub> = (1.37 ± 0.03) × 10⁹ L·mol⁻¹·s⁻¹**, R² = 0.9974).
 
 #### Laser Frequency Locking via Cesium-133 Saturated Absorption Spectroscopy
+[Project page](/projects/cs-frequency-locking/) · [Report PDF](/assets/pdf/cs_laser_locking_report.pdf)
 **Universitat de Barcelona · DigiQ EFFEQT Practical** · *October 2026*  
 *With Naël Alhamadah · Supervised by Antonio Rubio-Abadal*
 
@@ -127,6 +129,7 @@ Fourteen-week R&D internship bridging live-cell thermal hardware engineering and
 * Integrated an **Electro-Optic Modulator (Qubig EOM)** driven by a **Red Pitaya** running **Linien** open-source FPGA locking software through a +20 dBm RF amplifier, generating the derivative error signal and successfully locking the laser frequency onto an F = 4 hyperfine transition via PID control.
 
 #### Quantum Key Distribution (BB84) & Single-Photon Source Characterization
+[Project page](/projects/qkd-entangled-photons/) · [Report PDF](/assets/pdf/qkd_entangled_photons_report.pdf)
 **IPCMS · Guided Research Project** · *April 2026*  
 *With Naël Alhamadah*
 
