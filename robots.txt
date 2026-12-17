@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://CBarbecue.github.io/sitemap.xml
+Sitemap: https://CorentinBerhault.github.io/sitemap.xml
